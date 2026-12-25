@@ -22,7 +22,7 @@
             images.forEach(img => {
                 const card = document.createElement('div');
                 card.className = 'col-span-2 lg:col-span-3 xl:col-span-4 mb-6 rounded-lg overflow-hidden border border-gray-700 shadow-2xl';
-                card.innerHTML = `<img src="Physical_Group_Shots/${img}" class="w-full h-auto object-cover" />`;
+                card.innerHTML = `<img src="Physical_Group_Shots/${img}" loading="lazy" decoding="async" class="w-full h-auto object-cover" />`;
                 grid.appendChild(card);
             });
         };
@@ -302,7 +302,7 @@
                 card.innerHTML = `
                     <div class="relative pt-[100%] bg-white/90 group-hover:bg-white transition-colors duration-300">
                         <div class="absolute inset-0 w-full h-full">
-                            <img src="${item.img}" onerror="this.src='https://via.placeholder.com/300x300?text=圖片待補'" class="absolute inset-0 w-full h-full object-contain p-4 drop-shadow-xl ${item.sold ? 'grayscale opacity-40' : ''}">
+                            <img src="${item.img}" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/300x300?text=圖片待補'" class="absolute inset-0 w-full h-full object-contain p-4 drop-shadow-xl ${item.sold ? 'grayscale opacity-40' : ''}">
                             ${item.sold ? '<div class="absolute inset-0 flex items-center justify-center z-10"><span class="bg-red-700/90 text-white font-bold py-2 px-6 rounded transform -rotate-12 border-2 border-white/80 shadow-2xl text-2xl tracking-widest backdrop-blur-sm pointer-events-none">SOLD OUT</span></div>' : ''}
                         </div>
                         <span class="absolute top-2 left-2 ${badgeColor} text-xs px-2 py-1 rounded font-bold border border-white/20">${item.number}</span>
@@ -346,7 +346,7 @@
             images.forEach(img => {
                 const card = document.createElement('div');
                 card.className = 'col-span-2 lg:col-span-3 xl:col-span-4 mb-6 rounded-lg overflow-hidden border border-gray-700 shadow-2xl';
-                card.innerHTML = `<img src="Physical_Group_Shots/${img}" class="w-full h-auto object-cover" />`;
+                card.innerHTML = `<img src="Physical_Group_Shots/${img}" loading="lazy" decoding="async" class="w-full h-auto object-cover" />`;
                 grid.appendChild(card);
             });
         };
